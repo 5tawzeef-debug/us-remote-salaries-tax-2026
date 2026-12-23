@@ -1,0 +1,51 @@
+slug,state_code,state_name,state_income_tax_pct,median_remote_hourly_usd,hub_cities,top_hiring_sectors,source_url
+texas,TX,Texas,0,54,"Austin, Dallas, Houston, San Antonio","Software, Cloud, Energy Tech, FinTech, Healthcare",https://jobholds.com/remote-jobs/texas
+florida,FL,Florida,0,50,"Miami, Tampa, Orlando, Jacksonville","FinTech, SaaS Sales, Telehealth, Logistics, Marketing",https://jobholds.com/remote-jobs/florida
+washington,WA,Washington,0,66,"Seattle, Bellevue, Tacoma, Spokane","Cloud Engineering, AI/ML, E-Commerce, Cybersecurity",https://jobholds.com/remote-jobs/washington
+nevada,NV,Nevada,0,48,"Las Vegas, Henderson, Reno","Hospitality Tech, Customer Success, FinTech, Operations",https://jobholds.com/remote-jobs/nevada
+california,CA,California,9.3,72,"San Francisco, Los Angeles, San Diego, San Jose","AI/ML, SaaS Engineering, Product Management, Biotech",https://jobholds.com/remote-jobs/california
+new-york,NY,"New York",6.85,68,"New York City, Buffalo, Rochester, Albany","Finance, AdTech, Enterprise SaaS, Media, Legal",https://jobholds.com/remote-jobs/new-york
+colorado,CO,Colorado,4.4,58,"Denver, Boulder, Colorado Springs","Aerospace, DevOps, CleanTech, SaaS, Data Science",https://jobholds.com/remote-jobs/colorado
+virginia,VA,Virginia,5.75,60,"Arlington, Reston, Richmond, Virginia Beach","Cybersecurity, Cloud Architecture, GovTech, Consulting",https://jobholds.com/remote-jobs/virginia
+georgia,GA,Georgia,5.39,52,"Atlanta, Savannah, Augusta","Payments/FinTech, Supply Chain, SaaS, Digital Marketing",https://jobholds.com/remote-jobs/georgia
+north-carolina,NC,"North Carolina",4.25,55,"Raleigh-Durham, Charlotte, Greensboro","Banking Tech, Biotech, Software Engineering, QA",https://jobholds.com/remote-jobs/north-carolina
+illinois,IL,Illinois,4.95,56,"Chicago, Naperville, Aurora","FinTech, Enterprise B2B, Healthcare IT, Logistics",https://jobholds.com/remote-jobs/illinois
+pennsylvania,PA,Pennsylvania,3.07,52,"Philadelphia, Pittsburgh, Harrisburg","Robotics/AI, Healthcare, Insurance Tech, Finance",https://jobholds.com/remote-jobs/pennsylvania
+ohio,OH,Ohio,3.5,49,"Columbus, Cleveland, Cincinnati","Insurance, Healthcare, Retail Tech, Customer Ops",https://jobholds.com/remote-jobs/ohio
+arizona,AZ,Arizona,2.5,51,"Phoenix, Scottsdale, Tucson, Tempe","Semiconductors, SaaS Sales, FinTech, Remote Support",https://jobholds.com/remote-jobs/arizona
+massachusetts,MA,Massachusetts,5,65,"Boston, Cambridge, Worcester","Biotech, AI/ML, Cybersecurity, EdTech, Finance",https://jobholds.com/remote-jobs/massachusetts
+alabama,AL,Alabama,5,45,"Huntsville, Birmingham, Mobile","Aerospace, Defense Tech, Healthcare, Engineering",https://jobholds.com/remote-jobs/alabama
+alaska,AK,Alaska,0,52,"Anchorage, Fairbanks, Juneau","Energy, Logistics, Telehealth, Remote IT",https://jobholds.com/remote-jobs/alaska
+arkansas,AR,Arkansas,3.9,44,"Bentonville, Little Rock, Fayetteville","Retail Tech, Supply Chain, Healthcare, Customer Support",https://jobholds.com/remote-jobs/arkansas
+connecticut,CT,Connecticut,5.5,61,"Stamford, Hartford, New Haven","Insurance, FinTech, Biotech, Enterprise SaaS",https://jobholds.com/remote-jobs/connecticut
+delaware,DE,Delaware,6.6,54,"Wilmington, Dover, Newark","Banking, Legal Tech, FinTech, Compliance",https://jobholds.com/remote-jobs/delaware
+hawaii,HI,Hawaii,8.25,55,"Honolulu, Hilo, Kailua","Hospitality Tech, Cybersecurity, Healthcare, Remote Ops",https://jobholds.com/remote-jobs/hawaii
+idaho,ID,Idaho,5.695,48,"Boise, Meridian, Nampa","Semiconductors, SaaS, Software Engineering, Operations",https://jobholds.com/remote-jobs/idaho
+indiana,IN,Indiana,3,48,"Indianapolis, Fort Wayne, Bloomington","B2B SaaS, Healthcare IT, Logistics, Pharma",https://jobholds.com/remote-jobs/indiana
+iowa,IA,Iowa,3.8,47,"Des Moines, Cedar Rapids, Iowa City","Insurance Tech, AgTech, Finance, Remote Support",https://jobholds.com/remote-jobs/iowa
+kansas,KS,Kansas,5.58,47,"Overland Park, Wichita, Kansas City","Healthcare, Aviation Tech, Finance, Telecommunications",https://jobholds.com/remote-jobs/kansas
+kentucky,KY,Kentucky,4,46,"Louisville, Lexington, Bowling Green","Healthcare, Supply Chain, Customer Ops, IT",https://jobholds.com/remote-jobs/kentucky
+louisiana,LA,Louisiana,3,45,"New Orleans, Baton Rouge, Shreveport","Energy Tech, Media, Healthcare, Remote Finance",https://jobholds.com/remote-jobs/louisiana
+maine,ME,Maine,7.15,50,"Portland, Bangor, Augusta","FinTech, Healthcare, EdTech, Digital Marketing",https://jobholds.com/remote-jobs/maine
+maryland,MD,Maryland,5.75,61,"Baltimore, Bethesda, Rockville","Cybersecurity, Biotech, GovTech, Data Science",https://jobholds.com/remote-jobs/maryland
+michigan,MI,Michigan,4.25,51,"Detroit, Ann Arbor, Grand Rapids","Mobility/AutoTech, FinTech, Software, Healthcare",https://jobholds.com/remote-jobs/michigan
+minnesota,MN,Minnesota,7.85,56,"Minneapolis, St. Paul, Rochester","MedTech, Retail Tech, Finance, Enterprise IT",https://jobholds.com/remote-jobs/minnesota
+mississippi,MS,Mississippi,4.4,43,"Jackson, Gulfport, Hattiesburg","Healthcare, Customer Support, Logistics, IT",https://jobholds.com/remote-jobs/mississippi
+missouri,MO,Missouri,4.7,49,"St. Louis, Kansas City, Springfield","FinTech, AgTech, Healthcare IT, SaaS",https://jobholds.com/remote-jobs/missouri
+montana,MT,Montana,5.9,48,"Bozeman, Missoula, Billings","Cloud SaaS, Cybersecurity, Remote Sales, Outdoor Tech",https://jobholds.com/remote-jobs/montana
+nebraska,NE,Nebraska,5.2,48,"Omaha, Lincoln, Bellevue","FinTech, Insurance, Logistics, Software Engineering",https://jobholds.com/remote-jobs/nebraska
+new-hampshire,NH,"New Hampshire",0,56,"Manchester, Nashua, Portsmouth","Software, Healthcare, Finance, Consulting",https://jobholds.com/remote-jobs/new-hampshire
+new-jersey,NJ,"New Jersey",6.37,63,"Jersey City, Newark, Princeton","Pharma, FinTech, Telecom, Enterprise SaaS",https://jobholds.com/remote-jobs/new-jersey
+new-mexico,NM,"New Mexico",4.9,47,"Albuquerque, Santa Fe, Las Cruces","Aerospace, CleanTech, Healthcare, Remote IT",https://jobholds.com/remote-jobs/new-mexico
+north-dakota,ND,"North Dakota",1.95,47,"Fargo, Bismarck, Grand Forks","AgTech, Software, Healthcare, Finance",https://jobholds.com/remote-jobs/north-dakota
+oklahoma,OK,Oklahoma,4.75,46,"Oklahoma City, Tulsa, Norman","Energy Tech, Aerospace, FinTech, Customer Ops",https://jobholds.com/remote-jobs/oklahoma
+oregon,OR,Oregon,8.75,58,"Portland, Eugene, Bend","Semiconductors, SaaS, CleanTech, UX/UI Design",https://jobholds.com/remote-jobs/oregon
+rhode-island,RI,"Rhode Island",4.75,55,"Providence, Warwick, Cranston","Healthcare, Design, FinTech, EdTech",https://jobholds.com/remote-jobs/rhode-island
+south-carolina,SC,"South Carolina",6.2,49,"Charleston, Greenville, Columbia","SaaS, Supply Chain, Healthcare, Remote Sales",https://jobholds.com/remote-jobs/south-carolina
+south-dakota,SD,"South Dakota",0,48,"Sioux Falls, Rapid City, Aberdeen","Banking/FinTech, Healthcare, Remote Support, IT",https://jobholds.com/remote-jobs/south-dakota
+tennessee,TN,Tennessee,0,52,"Nashville, Memphis, Knoxville","Healthcare IT, Music/Media Tech, Logistics, FinTech",https://jobholds.com/remote-jobs/tennessee
+utah,UT,Utah,4.55,56,"Salt Lake City, Lehi, Provo","Silicon Slopes SaaS, FinTech, Cybersecurity, Sales",https://jobholds.com/remote-jobs/utah
+vermont,VT,Vermont,6.6,51,"Burlington, Montpelier, South Burlington","CleanTech, EdTech, Healthcare, Software",https://jobholds.com/remote-jobs/vermont
+west-virginia,WV,"West Virginia",4.82,44,"Charleston, Morgantown, Huntington","Healthcare, Remote Support, GovTech, Cybersecurity",https://jobholds.com/remote-jobs/west-virginia
+wisconsin,WI,Wisconsin,5.3,51,"Madison, Milwaukee, Green Bay","HealthTech, Insurance, Manufacturing IT, FinTech",https://jobholds.com/remote-jobs/wisconsin
+wyoming,WY,Wyoming,0,50,"Cheyenne, Casper, Jackson","FinTech/Web3, Energy Tech, Remote Operations, IT",https://jobholds.com/remote-jobs/wyoming
