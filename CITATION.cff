@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "2026 US 50-State Remote Work Tax Rates & 30-Role Salary Benchmarks Dataset"
+authors:
+  - name: "JobHolds.com"
+url: "https://jobholds.com/salaries"
+repository-code: "https://github.com/5tawzeef-debug/us-remote-salaries-tax-2026"
+license: CC-BY-4.0
+version: "2026"
+date-released: "2026-12-23"
