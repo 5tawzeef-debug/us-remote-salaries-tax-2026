@@ -18,3 +18,7 @@ A verified, structured open dataset covering **2026 US state income tax rates an
 
 ## Citation
 > JobHolds.com (2026). *2026 US 50-State Remote Work Tax Rates & 30-Role Salary Benchmarks Dataset*. https://jobholds.com/salaries
+
+## Snapshot & freshness
+
+This repository is a **December 2026 snapshot** (snapshot/updated: 2026-12-23), not a live feed. Figures may have changed since then — check the source site for current values: https://jobholds.com/salaries
